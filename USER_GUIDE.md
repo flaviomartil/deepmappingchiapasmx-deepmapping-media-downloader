@@ -18,17 +18,17 @@
 
 ### Edición portable
 
-1. Descomprime `DeepMediaDownloader-1.0.0-portable.zip` o abre la carpeta `dist\DeepMediaDownloader`.
+1. Descomprime `DeepMediaDownloader-1.2.0-portable.zip` o abre la carpeta `dist\DeepMediaDownloader`.
 2. Ejecuta `DeepMediaDownloader.exe`.
 3. No requiere instalación. Si Smart App Control bloquea el ejecutable sin firma, usa `run.ps1` desde el código fuente o solicita a tu organización un binario firmado.
 
 ### Instalador
 
-Ejecuta `DeepMediaDownloader-1.0.0-Setup.exe`. Se instala en `%LOCALAPPDATA%\Programs\DeepMediaDownloader` y crea accesos directos en el menú Inicio. No requiere administrador.
+Ejecuta `DeepMediaDownloader-1.2.0-Setup.exe`. Se instala en `%LOCALAPPDATA%\Programs\DeepMediaDownloader` y crea accesos directos en el menú Inicio. No requiere administrador.
 
 ## 2. Nueva descarga
 
-![Nueva descarga](../assets/page-new.png)
+![Nueva descarga](capturas/03-ficha-tecnica.png)
 
 ### 2.1 Analizar una URL
 
@@ -64,6 +64,8 @@ Muestra, cuando el origen lo permite:
 | **AUDIO PRODUCTION** | Música y podcast | Solo audio, mejor pista disponible. |
 | **UNIVERSAL MP4** | Compartir o editar | MP4; permite conversión si el códec no es compatible. |
 | **ARCHIVO DIGITAL** | Preservación | Metadatos, subtítulos y capítulos; contenedor de archivo. |
+
+> **Novedad en el código (13 de diciembre de 2026):** el núcleo ya admite los perfiles `blender` (exporta una secuencia de imágenes para el secuenciador de Blender) y `broadcast` (MXF) y un sistema de complementos. Todavía no aparecen en el selector de perfiles de la interfaz; consulta el [CHANGELOG](CHANGELOG.md).
 
 ### 2.4 Modo
 
@@ -121,7 +123,7 @@ Pulsa **Añadir a la cola**. Si ya existe una descarga activa o completada con l
 
 ## 3. Cola de descargas
 
-![Cola](../assets/page-queue.png)
+![Cola](capturas/05-cola-de-descargas.png)
 
 La cola muestra:
 
@@ -147,7 +149,7 @@ Un trabajo fallido se puede reintentar desde la cola. Se conservan las opciones 
 
 ## 4. Historial
 
-![Historial](../assets/page-history.png)
+![Historial](capturas/09-historial.png)
 
 - Busca por título, plataforma o URL.
 - Filtra por estado.
@@ -158,7 +160,7 @@ Un trabajo fallido se puede reintentar desde la cola. Se conservan las opciones 
 
 ## 5. Biblioteca multimedia
 
-![Biblioteca](../assets/page-library.png)
+![Biblioteca](capturas/08-biblioteca.png)
 
 1. Elige la carpeta de biblioteca con **Cambiar carpeta**.
 2. Pulsa **Escanear carpeta**.
@@ -170,7 +172,7 @@ La biblioteca usa FFprobe y una caché por ruta, tamaño y fecha de modificació
 
 ## 6. Configuración
 
-![Configuración](../assets/page-settings.png)
+![Configuración](capturas/06-configuracion.png)
 
 - **Carpeta de descargas** y **Carpeta de biblioteca**.
 - **Descargas simultáneas** (1–6).
@@ -198,7 +200,7 @@ Los caracteres no válidos para Windows se sustituyen por `_`. Los nombres reser
 
 ## 7. Sistema y dependencias
 
-![Sistema](../assets/page-system.png)
+![Sistema](capturas/07-sistema-y-dependencias.png)
 
 Muestra:
 
